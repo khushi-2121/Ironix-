@@ -231,3 +231,5 @@ Deploy both frontend and backend together as **one Web Service** on Render:
 - **Email shows `SMTP Not Configured` or `Authentication failed`:** Confirm `SMTP_HOST`, `SMTP_USER`, and `SMTP_PASS` do not contain placeholder strings. For Gmail, use an App Password rather than your account password.
 - **WhatsApp fails (`131030` / `131047` / `132000`):** Ensure `+91 6351871271` is in the allowed recipient list (test mode) or opted in, your `WHATSAPP_TEMPLATE_NAME` is approved by Meta in `WHATSAPP_TEMPLATE_LANGUAGE`, and the template body parameter count matches.
 - **API 404 or CORS error in production:** Ensure `frontend/dist` was built with `npm run build` (using relative `/api` paths) and `CLIENT_URL` matches your Render public HTTPS URL.
+#   I r o n i x -  
+ 
