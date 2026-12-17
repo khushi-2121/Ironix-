@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="symGrad" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0BA5CF"/>
+      <stop offset="100%" stop-color="#086495"/>
+    </linearGradient>
+    <linearGradient id="symSwoosh" x1="8" y1="76" x2="92" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#086495"/>
+      <stop offset="60%" stop-color="#0BA5CF"/>
+      <stop offset="100%" stop-color="#BDDBE4"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="88" height="88" rx="22" fill="#050C1E"/>
+  <rect x="7.5" y="7.5" width="85" height="85" rx="20.5" stroke="#0BA5CF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M31 28H69V37H55.5V62H69V71H31V62H44.5V37H31V28Z" fill="url(#symGrad)"/>
+  <path d="M16 72C34 78 60 66 84 30C72 52 50 70 16 72Z" fill="url(#symSwoosh)"/>
+  <circle cx="82" cy="30" r="4.2" fill="#0BA5CF"/>
+</svg>

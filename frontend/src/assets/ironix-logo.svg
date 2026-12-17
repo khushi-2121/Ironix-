@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="8" y1="8" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0BA5CF"/>
+      <stop offset="100%" stop-color="#086495"/>
+    </linearGradient>
+    <linearGradient id="logoSwoosh" x1="12" y1="74" x2="88" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#086495"/>
+      <stop offset="55%" stop-color="#0BA5CF"/>
+      <stop offset="100%" stop-color="#BDDBE4"/>
+    </linearGradient>
+  </defs>
+  <!-- Logo Symbol -->
+  <rect x="6" y="8" width="80" height="80" rx="18" fill="#050C1E"/>
+  <rect x="7" y="9" width="78" height="78" rx="17" stroke="#0BA5CF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M29 27H63V35H50.5V59H63V67H29V59H41.5V35H29V27Z" fill="url(#logoGrad)"/>
+  <path d="M15 69C32 74 56 63 77 30C66 50 47 67 15 69Z" fill="url(#logoSwoosh)"/>
+  <circle cx="76" cy="30" r="3.8" fill="#0BA5CF"/>
+
+  <!-- Wordmark -->
+  <text x="104" y="47" fill="#050C1E" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="4">IRONIX</text>
+  <text x="106" y="72" fill="#086495" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="5.5">TECHNOLOGY</text>
+  <!-- Accent Swoosh Underline -->
+  <path d="M104 82C186 85 274 82 396 76C310 86 196 89 104 82Z" fill="url(#logoGrad)"/>
+</svg>
